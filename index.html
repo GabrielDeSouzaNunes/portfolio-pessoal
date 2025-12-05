@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfólio — Gabriel</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="#sobre">Gabriel</a>
+      <button id="menu-toggle" class="icon-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav id="main-nav" class="nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#formacao">Formação</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+        <button id="theme-toggle" class="theme-pill" aria-label="Alternar tema" aria-pressed="false">
+          <span class="pill-track"><span class="pill-knob"></span></span>
+          <span class="pill-text">Modo: Claro</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero container">
+    <div class="hero-layout">
+      <div class="hero-main">
+        <h1>Gabriel</h1>
+        <p class="lead"> Gerente de Redes — Desenvolvedor Full Stack — interfaces acessíveis, performáticas e elegantes. </p>
+        <p class="meta"> • HTML5 • CSS3 • JavaScript • UI/UX  <br> • Python • Java • C# • C++ <br>
+        • Planejamento de Infraestrutura de Redes <br> • AWS • Google Cloud • SQL • entre outros...</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#portfolio">Ver projetos</a>
+          <a class="btn-secondary" href="#contato">Contato</a>
+        </div>
+      </div>
+      <div class="hero-side">
+        <div class="stat-card"><h3>2</h3><p>Projetos</p></div>
+        <div class="stat-card"><h3>10</h3><p>Anos</p></div>
+        <div class="stat-card"><h3>Inglês</h3><p>Fluente</p></div>
+        <div class="stat-card"><h3>Português</h3><p>Nativo</p></div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="sobre" class="section container">
+      <div class="section-grid">
+        <article class="card">
+          <h2>Sobre mim</h2>
+          <p>Olá — eu sou <strong>Gabriel de Souza Nunes</strong>!<br><br>Atualmente sou gerente de Redes
+            e Telecomunicações em Provedor de Internet(ISP). <br> Sou responsável por garantir a alta disponibilidade e escalabilidade
+            da insfraestrutura de rede.<br>Gerencio equipes técnicas e otimizo a qualidade do serviço (QoS/SLA) para nossos clientes.</p>
+          <p>Hobbies: Jogos eletrônicos, jogos de tabuleiro, leitura...</p>
+        </article>
+        <aside class="card side-card">
+          <h3>Resumo</h3>
+          <ul>
+            <li><strong>Formação:</strong> Ciência de Dados</li>
+            <li><strong>Local:</strong> Gravataí, RS</li>
+            <li><strong>E-mail:</strong>gabriel.arc.tec@gmail.com</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="formacao" class="section container">
+      <h2 class="section-title">Formação</h2>
+      <div class="cards-row">
+        <div class="card">
+          <h3>Tecnologia em Ciência de Dados</h3>
+          <p><strong>Instituição:</strong> UNINTER</p>
+          <p><strong>Ano:</strong> 2025 - Em andamento</p>
+        </div>
+        <div class="card">
+          <h3>Certificações</h3>
+          <p>Redes de Computadores  - CISCO</p>
+        </div>
+        <div class="card">
+          <h3>Idiomas</h3>
+          <p>Português (nativo);<br> Inglês (fluente)</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section container">
+      <h2 class="section-title">Portfólio</h2>
+      <div class="portfolio-grid">
+        <article class="project-card">
+          <br><h3>Atividade Pratica Linguagem de Programação 1</h3>
+          <p>Código disponibilizado no Google Colab de uma atividade realizada na disciplina de Linguagem de Programação.</p>
+          <div class="project-actions">
+            <a href="https://colab.research.google.com/drive/1uwnMMubAq561kA6BzABn42U4dVjI-ACU?usp=sharing" class="link">Clique para ver mais</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <br><h3>Aplicativo para provedor de internet</h3>
+          <p>Aplicação responsiva com foco em acessibilidade e performance.</p>
+          <div class="project-actions">
+            <a href="https://play.google.com/store/apps/details?id=br.com.masternetrs.ixc" class="link">Clique para ver mais</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="section container">
+      <h2 class="section-title">Contato</h2>
+      <div class="contact-grid">
+        <form id="contact-form" class="form-card" novalidate>
+          <h3>Envie uma mensagem</h3>
+          <label for="name">Nome</label>
+          <input id="name" name="name" type="text" required />
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required />
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+          <div class="form-actions">
+            <button type="submit" class="btn-primary">Enviar</button>
+            <button type="reset" class="btn-secondary">Limpar</button>
+          </div>
+        </form>
+        <aside class="card contact-info">
+          <h3>Informações</h3> <br>
+          <p>Prefere enviar um e-mail direto? <a href="http://www.gmail.com"> gabriel.arc.tec@gmail.com</a></p>
+          <ul>
+            <strong>Local:</strong> Gravataí, RS <br><br>
+            <strong>Disponibilidade:</strong> Freelance
+          </ul>
+        </aside>
+      </div>
+      <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+          <p id="modal-text">Mensagem enviada com sucesso!</p>
+          <button id="modal-close" class="btn-primary">Fechar</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="year"></span> Gabriel — <a href="#sobre">Voltar ao topo</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
